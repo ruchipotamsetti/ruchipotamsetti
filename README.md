@@ -15,7 +15,7 @@
 
 ### 🧠 About me
 
-- 🎓 Wrapping up my Master's at UF - one semester left, infinite coffee consumed
+- 🎓 Graduated with Master's in CS from UF - The coffee dependency remains a feature, not a bug.
 - 💻 Full-stack engineer who wandered into distributed systems and never left
 - 🔭 Currently working on real-time ML pipelines and mass spectrometry visualization tools @ SunLab, UF
 - 🌱 Most recent rabbit hole: Building StreamRank using **Apache Kafka + collaborative filtering** - turns out recommending movies is harder than watching them
