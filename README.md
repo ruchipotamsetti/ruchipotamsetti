@@ -17,10 +17,10 @@
 
 - 🎓 Graduated with Master's in CS from UF - The coffee dependency remains a feature, not a bug.
 - 💻 Full-stack engineer who wandered into distributed systems and never left
-- 🔭 Currently working on real-time ML pipelines and mass spectrometry visualization tools @ SunLab, UF
-- 🌱 Most recent rabbit hole: Building StreamRank using **Apache Kafka + collaborative filtering** - turns out recommending movies is harder than watching them
+- 🔭 Currently working on building a platform that extends the reach of academic medicine into underserved communities @ Intersect Healthcare Systems Inc.
+- 🌱 Most recent rabbit hole: MCP servers
 - 🏆 Certified in OCI Generative AI, AWS, and Azure - yes, all three clouds, no I don't have a favourite
-- 🔍 Open to **SWE, AI Engineering, and Backend Engineering** roles starting May 2026
+- 🔍 Open to **SWE, AI Engineering, and Backend Engineering** roles 
 - ⚡ Fun fact: I paint, draw, and have consumed an irresponsible amount of crime TV: Law and Order, The Mentalist, Dexter, Elementary, Bones, NCIS, Castle, CSI. I basically have a PhD in fictional forensics.
 
 ---
