@@ -18,7 +18,7 @@
 - 🎓 Graduated with Master's in CS from UF - The coffee dependency remains a feature, not a bug.
 - 💻 Full-stack engineer who wandered into distributed systems and never left
 - 🔭 Currently working on building a platform that extends the reach of academic medicine into underserved communities @ Intersect Healthcare Systems Inc.
-- 🌱 Most recent rabbit hole: MCP servers
+- 🌱 Most recent rabbit hole: building [JobYoink](https://github.com/ruchipotamsetti/jobyoink), a Chrome extension, and learning that every job site hides its details somewhere different
 - 🏆 Certified in OCI Generative AI, AWS, and Azure - yes, all three clouds, no I don't have a favourite
 - 🔍 Open to **SWE, AI Engineering, and Backend Engineering** roles 
 - ⚡ Fun fact: I paint, draw, and have consumed an irresponsible amount of crime TV: Law and Order, The Mentalist, Dexter, Elementary, Bones, NCIS, Castle, CSI. I basically have a PhD in fictional forensics.
@@ -30,6 +30,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ruchita-potamsetti)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://ruchitapotamsetti.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ruchita.potamsetti@outlook.com)
+[![X](https://img.shields.io/twitter/follow/:ruchita_twts)](https://x.com/ruchita_twts)
 
 ---
 
@@ -90,6 +91,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [✂️ JobYoink](https://github.com/ruchipotamsetti/jobyoink) | Chrome extension that copies a clean job description plus key details (location, work type, pay, job ID) in one click, ready to paste into Claude or ChatGPT to tailor a resume. Handles the quirks of Ashby, Greenhouse, Lever, Workable, Workday and Rippling. Runs fully locally. | JavaScript · Chrome Extensions (MV3) |
 | [⚡ StreamRank](https://github.com/ruchipotamsetti/streamrank) | Real-time movie recommendation engine — Kafka streams clicks, Redis caches results, collaborative filtering does the magic | Kafka · Redis · scikit-learn · Streamlit · Docker |
 | [☕ Bean Journal](https://github.com/ruchipotamsetti/bean-journal) | Full-stack coffee logging app with a custom design system. For people who take coffee too seriously. | Next.js · Supabase · Prisma · Tailwind |
 | [🏥 MediConnect](https://github.com/ruchipotamsetti/MediConnect) | AI triage platform that cuts patient wait time from 8 mins to under 3 mins using a voice-enabled LLM agent | React · Gemini API · Python |
