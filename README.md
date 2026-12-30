@@ -26,4 +26,4 @@
 
 <picture><source media="(max-width: 600px)" srcset="art/interests-phone.svg"><img src="art/interests.svg" width="100%" alt="Art and craft, movies and crime shows"></picture>
 
-<img src="art/badge-views.svg" height="28" alt="Profile views: 1,239"><img src="https://komarev.com/ghpvc/?username=ruchipotamsetti&style=pixel" width="1" height="1" alt="">
+<img src="art/badge-views.svg" height="28" alt="Profile views: 1,248"><img src="https://komarev.com/ghpvc/?username=ruchipotamsetti&style=pixel" width="1" height="1" alt="">
