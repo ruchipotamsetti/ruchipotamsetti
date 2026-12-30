@@ -1,112 +1,51 @@
-<!-- ruchipotamsetti/ruchipotamsetti — special profile repo ✨ -->
+<img src="art/hero.svg" width="100%" alt="Pixel art of Ruchita Potamsetti at her laptop, with her latest commit and a flower that grows as she codes">
 
-<h1 align="center">Hi, I'm Ruchita 👋</h1>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/caption-phone-dark.svg"><source media="(max-width: 600px)" srcset="art/caption-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/caption-dark.svg"><img src="art/caption-light.svg" width="100%" alt="The text is my latest commit. I type if I pushed code in the last three days. The flower grows with my commits from the last two weeks."></picture>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/tagline-phone-dark.svg"><source media="(max-width: 600px)" srcset="art/tagline-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/tagline-dark.svg"><img src="art/tagline-light.svg" width="100%" alt="Building products that make my life easier and eventually yours!"></picture>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/intro-phone-dark.svg"><source media="(max-width: 600px)" srcset="art/intro-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/intro-dark.svg"><img src="art/intro-light.svg" width="100%" alt="I am a software engineer at Intersect Healthcare Systems. I build full-stack products, backend services and AI tools. I am open to full-time SWE, AI engineering and backend roles."></picture>
+
+<a href="https://ruchitapotamsetti.vercel.app/"><img src="art/badge-portfolio.svg" height="36" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/ruchita-potamsetti"><img src="art/badge-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="mailto:ruchita.potamsetti@outlook.com"><img src="art/badge-email.svg" height="36" alt="Email"></a>
+<a href="https://x.com/ruchita_twts"><img src="art/badge-x.svg" height="36" alt="X, ruchita_twts"></a>
+
+### <img src="art/heading-about.svg" height="30" alt="About">
+
+<!-- about:start -->
+<picture><source media="(max-width: 600px)" srcset="art/about-phone.svg"><img src="art/about.svg" width="100%" alt="working on midnight-sale (Dec 29); sent 2 pull requests to claymation (Dec 29); worked on jobyoink (Dec 14); worked on portfolio (Dec 11); building a platform at Intersect Healthcare Systems that brings academic medicine to underserved communities (Jul 2026); finished MS in Computer Science at University of Florida (May 2026); rebuilt Pearson Test Prep at Ness Digital Engineering (2024); init: computer engineering student (2018)"></picture>
+<!-- about:end -->
+
+### <img src="art/heading-made.svg" height="30" alt="Things I have made">
 
 <p align="center">
-  <em>MS Computer Science @ University of Florida · May 2026<br/>
-  I like hard problems, clean solutions, and the occasional rabbit hole.
-  </em>
+<a href="https://yearendnotes.vercel.app"><img src="art/card-year-end-notes.svg" width="385" alt="Year End Notes: Friends fill your jar with notes. It stays sealed until New Year's Day."></a>
+<a href="https://github.com/ruchipotamsetti/jobyoink"><img src="art/card-jobyoink.svg" width="385" alt="JobYoink: Chrome extension that copies a clean job post, ready to tailor a resume."></a>
+<a href="https://github.com/ruchipotamsetti/streamrank"><img src="art/card-streamrank.svg" width="385" alt="StreamRank: Movie picks that change as you click. Clicks stream in, rankings come out."></a>
+<a href="https://github.com/ruchipotamsetti/bean-journal"><img src="art/card-bean-journal.svg" width="385" alt="Bean Journal: A tasting log and brew recipes for people who take coffee seriously."></a>
+<a href="https://github.com/ruchipotamsetti/MediConnect"><img src="art/card-mediconnect.svg" width="385" alt="MediConnect: Tell it your symptoms and it finds the right specialist. Hackathon demo."></a>
+<a href="https://ruchipotamsetti.github.io/midnight-sale/"><img src="art/card-midnight-sale.svg" width="385" alt="The Midnight Sale: Ten-second clay film about a mouse who sells milk by candlelight."></a>
 </p>
-<p align="center">
-  <img src="typing.gif" alt="Typing"/>
-</p>
 
----
+### <img src="art/heading-use.svg" height="30" alt="What I use">
 
-### 🧠 About me
+<img src="art/badge-python.svg" height="30" alt="Python">
+<img src="art/badge-typescript.svg" height="30" alt="TypeScript">
+<img src="art/badge-javascript.svg" height="30" alt="JavaScript">
+<img src="art/badge-java.svg" height="30" alt="Java">
+<img src="art/badge-go.svg" height="30" alt="Go">
+<img src="art/badge-react.svg" height="30" alt="React">
+<img src="art/badge-nextjs.svg" height="30" alt="Next.js">
+<img src="art/badge-kafka.svg" height="30" alt="Kafka">
+<img src="art/badge-redis.svg" height="30" alt="Redis">
+<img src="art/badge-postgres.svg" height="30" alt="Postgres">
+<img src="art/badge-docker.svg" height="30" alt="Docker">
+<img src="art/badge-aws.svg" height="30" alt="AWS">
+<img src="art/badge-pytorch.svg" height="30" alt="PyTorch">
 
-- 🎓 Graduated with Master's in CS from UF - The coffee dependency remains a feature, not a bug.
-- 💻 Full-stack engineer who wandered into distributed systems and never left
-- 🔭 Currently working on building a platform that extends the reach of academic medicine into underserved communities @ Intersect Healthcare Systems Inc.
-- 🌱 Most recent rabbit hole: building [JobYoink](https://github.com/ruchipotamsetti/jobyoink), a Chrome extension, and learning that every job site hides its details somewhere different
-- 🏆 Certified in OCI Generative AI, AWS, and Azure - yes, all three clouds, no I don't have a favourite
-- 🔍 Open to **SWE, AI Engineering, and Backend Engineering** roles 
-- ⚡ Fun fact: I paint, draw, and have consumed an irresponsible amount of crime TV: Law and Order, The Mentalist, Dexter, Elementary, Bones, NCIS, Castle, CSI. I basically have a PhD in fictional forensics.
+### <img src="art/heading-interests.svg" height="30" alt="My interests">
 
----
+<picture><source media="(max-width: 600px)" srcset="art/interests-phone.svg"><img src="art/interests.svg" width="100%" alt="Art and craft, movies and crime shows"></picture>
 
-### 🌐 Find me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ruchita-potamsetti)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://ruchitapotamsetti.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ruchita.potamsetti@outlook.com)
-[![X](https://img.shields.io/twitter/follow/:ruchita_twts)](https://x.com/ruchita_twts)
-
----
-
-### 💻 Tech stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=flat&logo=springboot&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat&logo=mui&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FF4B4B.svg?style=flat&logo=streamlit&logoColor=white)
-
-**Databases**
-
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase)
-
-**Distributed Systems & DevOps**
-
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=flat&logo=apachekafka)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white)
-
-**AI & ML**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-
----
-
-### 🚀 Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [✂️ JobYoink](https://github.com/ruchipotamsetti/jobyoink) | Chrome extension that copies a clean job description plus key details (location, work type, pay, job ID) in one click, ready to paste into Claude or ChatGPT to tailor a resume. Handles the quirks of Ashby, Greenhouse, Lever, Workable, Workday and Rippling. Runs fully locally. | JavaScript · Chrome Extensions (MV3) |
-| [⚡ StreamRank](https://github.com/ruchipotamsetti/streamrank) | Real-time movie recommendation engine — Kafka streams clicks, Redis caches results, collaborative filtering does the magic | Kafka · Redis · scikit-learn · Streamlit · Docker |
-| [☕ Bean Journal](https://github.com/ruchipotamsetti/bean-journal) | Full-stack coffee logging app with a custom design system. For people who take coffee too seriously. | Next.js · Supabase · Prisma · Tailwind |
-| [🏥 MediConnect](https://github.com/ruchipotamsetti/MediConnect) | AI triage platform that cuts patient wait time from 8 mins to under 3 mins using a voice-enabled LLM agent | React · Gemini API · Python |
-| [🔬 Multi-Tool Research Agent](https://github.com/ruchipotamsetti/multi-tool-ra) | Automates literature review — classify, summarize, retrieve related work, suggest ideas — in one pipeline | Python · Groq · NLP · Streamlit |
-
----
-
-### 📊 GitHub stats
-
-![](https://github-readme-stats.vercel.app/api?username=ruchipotamsetti&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=ruchipotamsetti&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ruchipotamsetti&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ruchipotamsetti&label=Profile%20views&color=0e75b6&style=flat" alt="ruchipotamsetti" />
-</p>
+<img src="art/badge-views.svg" height="36" alt="Profile views"><img src="https://komarev.com/ghpvc/?username=ruchipotamsetti&style=pixel" width="1" height="1" alt="">
