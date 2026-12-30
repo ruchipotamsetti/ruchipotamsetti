@@ -125,13 +125,13 @@ def about(rows, width):
     """The git log, drawn as a pixel window. Phones get a narrower one."""
     art = json.load(open("art/parts.json", encoding="utf-8"))
     phone = width < 600
-    size, line = 24, 26
+    size, line, gap = (23, 25, 12) if phone else (19, 21, 10)
     step = size * art["advance"] / 1000
     ink, cream, blue, coral, pink, grey = art["ink"], art["cream"], "#6FA8FF", "#FF7A59", "#FF9EB5", "#A79FAE"
     left = 66
-    out, y, nodes = [], 72, []
+    out, y, nodes = [], 68, []
     for sha, label, text, date, side in rows:
-        room = width - left - 18 - (0 if phone else 100)
+        room = width - left - 18 - (0 if phone else 90)
         chars = int(room // step)
         head = [(sha + " ", grey)] + ([(label + " ", coral)] if label else [])
         used = sum(len(t) for t, _ in head)
@@ -157,8 +157,8 @@ def about(rows, width):
             for p in parts[1:]:
                 y += line
                 out.append(letters(art, p, left, y, size, cream)[0])
-        y += line + 12
-    height = (y - 12) // 3 * 3 + 3
+        y += line + gap
+    height = (y - gap + 3) // 3 * 3 + 3
     graph = [f'<path fill="{blue}" d="M24 {nodes[0][0]}h3v{nodes[-1][0] - nodes[0][0]}h-3z"/>']
     for i, (ny, side) in enumerate(nodes):
         if side:                      # a branch leaves the main line and comes back
