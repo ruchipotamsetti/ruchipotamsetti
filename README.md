@@ -11,7 +11,7 @@
 ### <img src="art/heading-about.svg" height="24" alt="About">
 
 <!-- about:start -->
-<picture><source media="(max-width: 600px)" srcset="art/about-phone.svg"><img src="art/about.svg" width="100%" alt="working on midnight-sale (Dec 29); sent 2 pull requests to claymation, 2 merged (Dec 29); worked on jobyoink (Dec 14); worked on portfolio (Dec 11); building a platform at Intersect Healthcare Systems that brings academic medicine to underserved communities (Jul 2026); finished MS in Computer Science at University of Florida (May 2026); rebuilt Pearson Test Prep at Ness Digital Engineering (2024); init: computer engineering student (2018)"></picture>
+<picture><source media="(max-width: 600px)" srcset="art/about-phone.svg"><img src="art/about.svg" width="100%" alt="working on portfolio (Dec 31); worked on midnight-sale (Dec 29); sent 2 pull requests to claymation, 2 merged (Dec 29); worked on jobyoink (Dec 14); building a platform at Intersect Healthcare Systems that brings academic medicine to underserved communities (Jul 2026); finished MS in Computer Science at University of Florida (May 2026); rebuilt Pearson Test Prep at Ness Digital Engineering (2024); init: computer engineering student (2018)"></picture>
 <!-- about:end -->
 
 ### <img src="art/heading-made.svg" height="24" alt="Things I have made">
@@ -26,4 +26,4 @@
 
 <picture><source media="(max-width: 600px)" srcset="art/interests-phone.svg"><img src="art/interests.svg" width="100%" alt="Art and craft, movies and crime shows"></picture>
 
-<img src="art/badge-views.svg" height="28" alt="Profile views: 1,250"><img src="https://komarev.com/ghpvc/?username=ruchipotamsetti&style=pixel" width="1" height="1" alt="">
+<img src="art/badge-views.svg" height="28" alt="Profile views: 1,253"><img src="https://komarev.com/ghpvc/?username=ruchipotamsetti&style=pixel" width="1" height="1" alt="">
